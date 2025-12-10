@@ -1,0 +1,22 @@
+# CMake build files
+build/
+*.cmake
+CMakeFiles/
+CMakeCache.txt
+install/
+
+# Common Qt build artifacts
+*.o
+*.a
+*.so
+*.dll
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+qmake_*.prl
+*.user
+.qmake.stash
+
+# IDE/Editor specific files
+.vscode/
+*.pro.user
