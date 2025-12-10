@@ -20,3 +20,4 @@ qmake_*.prl
 # IDE/Editor specific files
 .vscode/
 *.pro.user
+.qtcreator/
